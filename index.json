@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "excel-automation",
+      "name": "Excel (AppleScript)",
+      "description": "Control Microsoft Excel via AppleScript on macOS",
+      "author": "Clawork Team",
+      "repo": "xukaifu/clawork-plugin-excel",
+      "platforms": ["darwin"],
+      "runtime": [],
+      "latest": "1.0.0",
+      "category": "productivity",
+      "license": "MIT"
+    }
+  ]
+}
