@@ -6,7 +6,7 @@
       "name": "Excel Pro (macOS)",
       "description": "Enhanced Excel automation for macOS — 40 tools with progressive disclosure (core/advanced/power)",
       "author": "Kaifu",
-      "repo": "xukaifu/clawork-plugin-excel-pro",
+      "repo": "xukaifu/excel-pro",
       "platforms": ["darwin"],
       "runtime": ["node"],
       "latest": "1.0.0",
